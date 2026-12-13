@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 报告主站系统故障
+    url: https://github.com/the-omega-institute/lean4human/issues/new/choose
+    about: 建仓、站点接口、榜单等共性问题
